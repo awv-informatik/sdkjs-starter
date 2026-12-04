@@ -2,8 +2,8 @@
 <br />
 
 ```shell
-git clone https://github.com/awv-informatik/buerli-starter
-cd buerli-starter/packages/with-solid-cache
+git clone https://github.com/awv-informatik/sdkjs-starter
+cd sdkjs-starter/packages/with-solid-cache
 npm install
 npm run dev
 ```

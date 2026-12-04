@@ -2,8 +2,8 @@
 <br />
 
 ```shell
-git clone https://github.com/awv-informatik/buerli-starter
-cd buerli-starter/packages/with-assembly-cache-robot
+git clone https://github.com/awv-informatik/sdkjs-starter
+cd sdkjs-starter/packages/with-assembly-cache-robot
 npm install
 npm run dev
 ```

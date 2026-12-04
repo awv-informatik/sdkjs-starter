@@ -1,18 +1,18 @@
-# buerli-starter
+# sdkjs-starter
 
 A collection of self-contained mini examples showing various features of the ClassCAD SDK (`@classcad/*`), and how to employ them in a React context.
 
 First, clone the repository.
 
 ```shell
-git clone https://github.com/awv-informatik/buerli-starter
-cd buerli-starter
+git clone https://github.com/awv-informatik/sdkjs-starter
+cd sdkjs-starter
 yarn
 ```
 
 ### Connect to ClassCAD
 
-**buerli-starter** needs the ClassCAD engine. It runs in your browser as WebAssembly, or natively on your server. Say which in the `.env` file in the root of this project.
+**sdkjs-starter** needs the ClassCAD engine. It runs in your browser as WebAssembly, or natively on your server. Say which in the `.env` file in the root of this project.
 
 ### Running ClassCAD in the browser (WebAssembly)
 
@@ -53,15 +53,15 @@ All examples inside `/packages` are self contained and can be ran and forked ind
 ## Starters
 
 <p>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-part-run"><img width="32%" src="packages/with-part-run/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-part-cache"><img width="32%" src="packages/with-part-cache/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-assembly-cache-as1ac214-jsx"><img width="32%" src="packages/with-assembly-cache-as1ac214-jsx/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-assembly-pipes"><img width="32%" src="packages/with-assembly-pipes/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-assembly-cache-robot"><img width="32%" src="packages/with-assembly-cache-robot/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-solid-cache"><img width="32%" src="packages/with-solid-cache/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-solid-cache-reuse"><img width="32%" src="packages/with-solid-cache-reuse/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-stepviewer"><img width="32%" src="packages/with-stepviewer/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-buerligons"><img width="32%" src="packages/with-buerligons/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-part-run"><img width="32%" src="packages/with-part-run/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-part-cache"><img width="32%" src="packages/with-part-cache/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-assembly-cache-as1ac214-jsx"><img width="32%" src="packages/with-assembly-cache-as1ac214-jsx/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-assembly-pipes"><img width="32%" src="packages/with-assembly-pipes/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-assembly-cache-robot"><img width="32%" src="packages/with-assembly-cache-robot/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-solid-cache"><img width="32%" src="packages/with-solid-cache/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-solid-cache-reuse"><img width="32%" src="packages/with-solid-cache-reuse/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-stepviewer"><img width="32%" src="packages/with-stepviewer/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-buerligons"><img width="32%" src="packages/with-buerligons/thumbnail.jpg" alt="Demo"/></a>
 </p>
 
 ### Links to our homepages and documentations
