@@ -2,8 +2,8 @@
 <br />
 
 ```shell
-git clone https://github.com/awv-informatik/buerli-starter
-cd buerli-starter/packages/with-buerligons
+git clone https://github.com/awv-informatik/sdkjs-starter
+cd sdkjs-starter/packages/with-buerligons
 npm install
 npm run dev
 ```
