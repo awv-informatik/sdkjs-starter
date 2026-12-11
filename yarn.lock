@@ -233,18 +233,18 @@
     hashery "^1.5.1"
     keyv "^5.6.0"
 
-"@classcad/api-js@https://awvstatic.com/classcad/download/alpha/21.2.1-alpha.185/js/classcad-api-js-21.2.1-alpha.185.tgz":
-  version "21.2.1-alpha.185"
-  resolved "https://awvstatic.com/classcad/download/alpha/21.2.1-alpha.185/js/classcad-api-js-21.2.1-alpha.185.tgz"
-  integrity sha512-tbycIRHcrxNu0RTYMvU5coiCE0cxuMBu9y22lA44GTTsdWxg9h3irEtugaAnhJG7AUqZ2iDPooQfKFbmWoTrqw==
+"@classcad/api-js@https://awvstatic.com/classcad/download/release/21.3.0/js/classcad-api-js-21.3.0.tgz":
+  version "21.3.0"
+  uid "705c5215193f61261ffab2c502cb47a8fb96ffbb"
+  resolved "https://awvstatic.com/classcad/download/release/21.3.0/js/classcad-api-js-21.3.0.tgz#705c5215193f61261ffab2c502cb47a8fb96ffbb"
 
-"@classcad/client@3.0.0-beta.20261119100608":
-  version "3.0.0-beta.20261119100608"
-  resolved "https://registry.npmjs.org/@classcad/client/-/client-3.0.0-beta.20261119100608.tgz"
-  integrity sha512-wLbqS3MvO8XvRj0b+F+wa0l1AiLqbBXrRF2Z2jswwLdUtp25QH3+RArSe/rmImkkuOX9rwNRPnmuryQWi0ZFvw==
+"@classcad/client@3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@classcad/client/-/client-3.0.0.tgz#9885473ef93bf5b1d5573e623f0358e9fde862bb"
+  integrity sha512-it7CpA2XeqBDFYmh7eo+juTpyfTIG8OlveXCVAHQSjN+btYI3K+TEX3amXg7OzdG09WNvjhixiKGXBCbghpxnw==
   dependencies:
-    "@classcad/api-js" "https://awvstatic.com/classcad/download/alpha/21.2.1-alpha.185/js/classcad-api-js-21.2.1-alpha.185.tgz"
-    "@classcad/sdkjs" "3.0.0-beta.20261119100608"
+    "@classcad/api-js" "https://awvstatic.com/classcad/download/release/21.3.0/js/classcad-api-js-21.3.0.tgz"
+    "@classcad/sdkjs" "3.0.0"
     "@types/events" "^3.0.3"
     base64-arraybuffer "^1.0.2"
     comlink "^4.4.2"
@@ -254,29 +254,30 @@
     path-browserify "^1.0.1"
     socket.io-client "^4.8.1"
     strict-event-emitter-types "^2.0.0"
+    three-stdlib "^2.36.1"
     uuid "^11.1.1"
 
-"@classcad/modeler@1.0.0-beta.20261119100608":
-  version "1.0.0-beta.20261119100608"
-  resolved "https://registry.npmjs.org/@classcad/modeler/-/modeler-1.0.0-beta.20261119100608.tgz"
-  integrity sha512-xZeki9q18uyOpDacx1H34OX1m511EsrCu42CDdTViKAqJtuI6qPJoP7eNIiIFrwzdOJ/87LeylOgx69pZ5UjpQ==
+"@classcad/modeler@1.0.0":
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/@classcad/modeler/-/modeler-1.0.0.tgz#52b15536d0bcaa90b0635a14e399ade9fdf2f921"
+  integrity sha512-AhOyOT5mKZ4RkqJn6zLwOEPYZKR7Hrr7ZNCOpJRfac0AJA7w0a7SlZba8xAm1KEOHRlemD3F2C1mk3WL/LdSYQ==
   dependencies:
-    "@classcad/client" "3.0.0-beta.20261119100608"
-    "@classcad/react" "3.0.0-beta.20261119100608"
-    "@classcad/react-cad" "3.0.0-beta.20261119100608"
-    "@classcad/sdkjs" "3.0.0-beta.20261119100608"
+    "@classcad/client" "3.0.0"
+    "@classcad/react" "3.0.0"
+    "@classcad/react-cad" "3.0.0"
+    "@classcad/sdkjs" "3.0.0"
     antd "^6.6.6"
     styled-components "^6.5.3"
     zustand "^5.0.15"
 
-"@classcad/react-cad@3.0.0-beta.20261119100608":
-  version "3.0.0-beta.20261119100608"
-  resolved "https://registry.npmjs.org/@classcad/react-cad/-/react-cad-3.0.0-beta.20261119100608.tgz"
-  integrity sha512-1DSAEXiumQA21JWpxgxcbKgDPYs8Sx6EnSDRflJy+UyN0q7aGkH1Y0lUDLwFuj5xj04BEanKlhhH1jWuNCvNIw==
+"@classcad/react-cad@3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@classcad/react-cad/-/react-cad-3.0.0.tgz#f116b73eba8f1b930e79192bedfce5773b14dead"
+  integrity sha512-03bx9u6CLB+hafwrWMcSLZ2OgbtBYiMz3zLGYIWmtNOJ5zWxC5f6j5mz2GQml4F0X2EXHs40uWNoSAnIrpA9pQ==
   dependencies:
     "@babel/runtime" "^7.29.10"
-    "@classcad/client" "3.0.0-beta.20261119100608"
-    "@classcad/react" "3.0.0-beta.20261119100608"
+    "@classcad/client" "3.0.0"
+    "@classcad/react" "3.0.0"
     "@dnd-kit/core" "^6.3.1"
     "@dnd-kit/modifiers" "^9.0.0"
     "@dnd-kit/sortable" "^10.0.0"
@@ -294,14 +295,14 @@
     uuid "^11.1.1"
     zustand "^5.0.15"
 
-"@classcad/react@3.0.0-beta.20261119100608":
-  version "3.0.0-beta.20261119100608"
-  resolved "https://registry.npmjs.org/@classcad/react/-/react-3.0.0-beta.20261119100608.tgz"
-  integrity sha512-/GGMVMU+BvIZdQuFWxFHfhBFVjulBSLh3KLpP7/pfP1YOzn54ejzqAL3HqcnbjaUmwikjv5wxCtLUZQEN67D7g==
+"@classcad/react@3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@classcad/react/-/react-3.0.0.tgz#5bdc5f401f624b25e567b330fc3f15c8b301b786"
+  integrity sha512-IC5htSRxSoVedTcZW5YZfZeUUGlqofWVcyGG2wsYNrFCzgVt1hV2KIVfs/LQbqIDKnHGZmebkHYAV36CI1Zdig==
   dependencies:
     "@ant-design/icons" "^6.3.4"
-    "@classcad/client" "3.0.0-beta.20261119100608"
-    "@classcad/sdkjs" "3.0.0-beta.20261119100608"
+    "@classcad/client" "3.0.0"
+    "@classcad/sdkjs" "3.0.0"
     "@react-spring/web" "^10.1.2"
     antd "^6.6.6"
     deepmerge "^4.3.1"
@@ -311,12 +312,12 @@
     uuid "^11.1.1"
     zustand "^5.0.15"
 
-"@classcad/sdkjs@3.0.0-beta.20261119100608":
-  version "3.0.0-beta.20261119100608"
-  resolved "https://registry.npmjs.org/@classcad/sdkjs/-/sdkjs-3.0.0-beta.20261119100608.tgz"
-  integrity sha512-duUmrphSyfImzPYKpzkkoiYE5Lkpsmv6Go7ldPquPsB/01/xow37XgyDL8hADmIHD75viWaUgGFkDKfV3vFdUA==
+"@classcad/sdkjs@3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@classcad/sdkjs/-/sdkjs-3.0.0.tgz#1834a98e8c969472042ed7ab70ad010779c115a6"
+  integrity sha512-rhRNAsYqCGrNRkt2WcWMurmfWNh30ZiAVVW0E+3wq3No1aJTNeB6G+e5RZTXRuAQVFWz6M4tNGbsqzUkI6mYJw==
   dependencies:
-    "@classcad/api-js" "https://awvstatic.com/classcad/download/alpha/21.2.1-alpha.185/js/classcad-api-js-21.2.1-alpha.185.tgz"
+    "@classcad/api-js" "https://awvstatic.com/classcad/download/release/21.3.0/js/classcad-api-js-21.3.0.tgz"
     uuid "^11.1.1"
     zustand "^5.0.15"
 
