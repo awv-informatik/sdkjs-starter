@@ -1,18 +1,18 @@
-# buerli-starter
+# sdkjs-starter
 
-A collection of self-contained mini examples showing various features of Buerli, and how to employ them in a React context.
+A collection of self-contained mini examples showing various features of the ClassCAD SDK (`@classcad/*`), and how to employ them in a React context.
 
 First, clone the repository.
 
 ```shell
-git clone https://github.com/awv-informatik/buerli-starter
-cd buerli-starter
+git clone https://github.com/awv-informatik/sdkjs-starter
+cd sdkjs-starter
 yarn
 ```
 
 ### Connect to ClassCAD
 
-**buerli-starter** needs the ClassCAD engine. It runs in your browser as WebAssembly, or natively on your server. Say which in the `.env` file in the root of this project.
+**sdkjs-starter** needs the ClassCAD engine. It runs in your browser as WebAssembly, or natively on your server. Say which in the `.env` file in the root of this project.
 
 ### Running ClassCAD in the browser (WebAssembly)
 
@@ -24,13 +24,13 @@ yarn
 CLASSCAD_PUBLIC_TOKEN=ccpk_…
 ```
 
-The token is public: it belongs in a page's code, and works on `localhost` and on the domains you register under **Domains** on your account. See [Quickstart with WebAssembly](https://buerli.io/docs/quickstart/wasm).
+The token is public: it belongs in a page's code, and works on `localhost` and on the domains you register under **Domains** on your account. See [Quickstart with WebAssembly](https://sdkjs.classcad.ch/docs/quickstart/wasm).
 
 > The first time ClassCAD starts in the browser, loading may take some time depending on your internet speed.
 
 ### Running ClassCAD natively
 
-The native engine (Business plan) runs on your server. Download it, give it its secret access token (`ccsk_…`, it never goes into a page) and start one of its two servers, as described in [Quickstart with a native engine](https://buerli.io/docs/quickstart/native). Then leave `CLASSCAD_PUBLIC_TOKEN` empty in `.env` and set the address of the server you started:
+The native engine (Business plan) runs on your server. Download it, give it its secret access token (`ccsk_…`, it never goes into a page) and start one of its two servers, as described in [Quickstart with a native engine](https://sdkjs.classcad.ch/docs/quickstart/native). Then leave `CLASSCAD_PUBLIC_TOKEN` empty in `.env` and set the address of the server you started:
 
 ```shell
 # classcad-cli worker, through WSClient
@@ -53,20 +53,20 @@ All examples inside `/packages` are self contained and can be ran and forked ind
 ## Starters
 
 <p>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-part-run"><img width="32%" src="packages/with-part-run/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-part-cache"><img width="32%" src="packages/with-part-cache/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-assembly-cache-as1ac214-jsx"><img width="32%" src="packages/with-assembly-cache-as1ac214-jsx/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-assembly-pipes"><img width="32%" src="packages/with-assembly-pipes/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-assembly-cache-robot"><img width="32%" src="packages/with-assembly-cache-robot/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-solid-cache"><img width="32%" src="packages/with-solid-cache/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-solid-cache-reuse"><img width="32%" src="packages/with-solid-cache-reuse/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-stepviewer"><img width="32%" src="packages/with-stepviewer/thumbnail.jpg" alt="Demo"/></a>
-  <a href="https://github.com/awv-informatik/buerli-starter/tree/main/packages/with-buerligons"><img width="32%" src="packages/with-buerligons/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-part-run"><img width="32%" src="packages/with-part-run/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-part-cache"><img width="32%" src="packages/with-part-cache/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-assembly-cache-as1ac214-jsx"><img width="32%" src="packages/with-assembly-cache-as1ac214-jsx/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-assembly-pipes"><img width="32%" src="packages/with-assembly-pipes/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-assembly-cache-robot"><img width="32%" src="packages/with-assembly-cache-robot/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-solid-cache"><img width="32%" src="packages/with-solid-cache/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-solid-cache-reuse"><img width="32%" src="packages/with-solid-cache-reuse/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-stepviewer"><img width="32%" src="packages/with-stepviewer/thumbnail.jpg" alt="Demo"/></a>
+  <a href="https://github.com/awv-informatik/sdkjs-starter/tree/main/packages/with-buerligons"><img width="32%" src="packages/with-buerligons/thumbnail.jpg" alt="Demo"/></a>
 </p>
 
 ### Links to our homepages and documentations
 
-- [buerligons.io](https://buerligons.io)
-- [buerli.io](https://buerli.io)
+- [modeler.classcad.ch](https://modeler.classcad.ch): the ClassCAD Modeler
+- [sdkjs.classcad.ch](https://sdkjs.classcad.ch): the ClassCAD SDK
 - [classcad.ch](https://classcad.ch)
 - [awv-informatik.ch](https://awv-informatik.ch)
